@@ -1,0 +1,41 @@
+app-card {
+  --card-header-padding: 24px;
+  --card-body-padding: 24px;
+  --card-footer-padding: 24px;
+
+  text-align: center;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background: white;
+  display: block;
+
+  .card-header {
+    background: mediumpurple;
+  }
+
+  .avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #ede7fe;
+    margin: 0 auto;
+    font-size: 40px;
+    line-height: 2;
+  }
+
+  .name {
+    color: #333;
+    font-size: 28px;
+  }
+
+  .role {
+    color: mediumpurple;
+    font-weight: 300;
+  }
+
+  .bio {
+    color: gray;
+    line-height: 1.5;
+  }
+}
