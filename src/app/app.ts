@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
+import { Card } from './card/card';
 import { Greeting } from './greeting/greeting';
 
 @Component({
   selector: 'app-root',
-  imports: [Greeting],
+  imports: [Greeting, Card],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

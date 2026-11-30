@@ -1,0 +1,15 @@
+.card {
+  overflow: hidden;
+
+  &-header {
+    padding: var(--card-header-padding, 16px);
+  }
+
+  &-body {
+    padding: var(--card-body-padding, 16px);
+  }
+
+  &-footer {
+    padding: var(--card-footer-padding, 16px);
+  }
+}

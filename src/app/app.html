@@ -1,3 +1,16 @@
 <h1>Hello, {{ name }}</h1>
 <p>This is the paragraph for the main app component.</p>
 <app-greeting [name]="'Heriz'" (nameChange)="handleNameChange()" />
+<app-card>
+  <h2 card-title>Multi Slot content</h2>
+  <p card-body>Sometimes we need to display content in multiple slots within a component.</p>
+  <div card-footer>
+    <button>Click Me</button>
+  </div>
+</app-card>
+
+<app-card>
+  <h2>Single Slot content (default)</h2>
+  <p>If no named is defined in the component, the content will be displayed in the default slot and inside ng-content
+  </p>
+</app-card>
